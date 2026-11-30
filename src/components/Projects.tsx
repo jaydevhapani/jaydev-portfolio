@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { FiGlobe, FiLayers, FiAward, FiUsers } from 'react-icons/fi'
+import RecallPulse from './RecallPulse'
 import { projectCategories, projectMeta } from '../data'
 
 export default function Projects() {
@@ -29,9 +30,11 @@ export default function Projects() {
             {projectMeta.total}+ production apps shipped across {projectMeta.countries.length} countries
           </p>
           <p className="text-xs mt-2" style={{ color: '#64748b', fontFamily: 'Fira Code, monospace' }}>
-            * Project names withheld under client confidentiality
+            * Client project names withheld under confidentiality
           </p>
         </motion.div>
+
+        <RecallPulse />
 
         {/* Top stats row */}
         <motion.div
