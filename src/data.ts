@@ -110,8 +110,8 @@ export const stats = [
 
 // Trust / social-proof strip shown under the hero CTA.
 export const trustSignals = [
-  'Available for select projects',
-  'Remote-first · works across time zones',
+  'Available for projects worldwide',
+  'Work from anywhere · collaborate across time zones',
   'Founder-friendly, product-minded',
 ]
 
@@ -212,7 +212,7 @@ export const hireReasons: HireReason[] = [
   {
     title: 'AI-First Workflow',
     description:
-      'I build with Claude, Copilot, and custom AI tooling wired into the pipeline — shipping faster and catching bugs before they reach your users.',
+      'I use Codex, Claude, and GitHub Copilot for implementation, debugging, refactoring, and code review. I also work with AI video editing tools to turn ideas into visual content.',
     icon: 'ai',
     color: '#8b5cf6',
   },
@@ -277,8 +277,8 @@ export const processSteps: ProcessStep[] = [
     phase: '04',
     title: 'AI-Assisted Development',
     description:
-      'Build in React Native with AI tooling wired into the loop — faster feature work, cleaner code, and reviews that catch issues early.',
-    tools: ['React Native', 'GitHub Copilot', 'Claude Code'],
+      'Use Codex and Claude to work through implementation, refactoring, and debugging, with hands-on review to keep the code aligned with the product and its architecture.',
+    tools: ['React Native', 'OpenAI Codex', 'Claude', 'GitHub Copilot'],
     color: '#8b5cf6',
   },
   {
@@ -304,6 +304,14 @@ export const processSteps: ProcessStep[] = [
       'Firebase Crashlytics, Analytics, and ANR triage in production — turning real usage into the next iteration. The product gets better after launch.',
     tools: ['Crashlytics', 'Analytics', 'Continuous Improvement'],
     color: '#10b981',
+  },
+  {
+    phase: '08',
+    title: 'AI Video Editing & Content',
+    description:
+      'Use AI tools to support video editing and creative content production, shaping the story, pacing, and final presentation with hands-on review.',
+    tools: ['AI Video Editing', 'Creative Content', 'Visual Storytelling'],
+    color: '#f59e0b',
   },
 ]
 
@@ -671,7 +679,7 @@ export const techMarquee: TechLogo[] = [
   { name: 'SQLite', icon: 'SiSqlite', color: '#003b57' },
   { name: 'Claude AI', icon: 'SiAnthropic', color: '#d97757' },
   { name: 'GitHub Copilot', icon: 'SiGithubcopilot', color: '#f8fafc' },
-  { name: 'OpenAI', icon: 'SiOpenai', color: '#10a37f' },
+  { name: 'OpenAI Codex', icon: 'SiOpenai', color: '#10a37f' },
   { name: 'Google Gemini', icon: 'SiGooglegemini', color: '#4285f4' },
   { name: 'Tailwind CSS', icon: 'SiTailwindcss', color: '#06b6d4' },
 ]

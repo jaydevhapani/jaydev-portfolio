@@ -185,7 +185,7 @@ export default function Skills() {
             {[
               'React Native', 'TypeScript', 'Redux', 'Firebase', 'CI/CD',
               'REST APIs', 'TanStack Query', 'SQLite', 'RevenueCat', 'OneSignal',
-              'Stripe', 'Claude AI', 'GitHub Copilot', 'Performance Optimisation',
+              'Stripe', 'OpenAI Codex', 'Claude', 'AI Video Editing', 'GitHub Copilot', 'Performance Optimisation',
             ].map((tag) => (
               <span key={tag} className="tech-badge">
                 {tag}

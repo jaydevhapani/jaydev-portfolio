@@ -51,7 +51,7 @@ export default function Hero() {
             >
               <span className="status-pill">
                 <span className="live-dot" />
-                Available for select projects · Remote-first
+                Available worldwide · Work from anywhere
               </span>
             </motion.div>
 

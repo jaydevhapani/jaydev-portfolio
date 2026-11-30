@@ -49,8 +49,8 @@ const contactItems = [
   },
   {
     icon: FiGlobe,
-    label: 'Remote Work',
-    value: 'Open to Remote',
+    label: 'Work Availability',
+    value: 'Available worldwide',
     href: null,
     color: '#10b981',
   },

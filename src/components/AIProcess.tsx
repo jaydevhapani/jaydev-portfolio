@@ -33,8 +33,8 @@ export default function AIProcess() {
             How I build products <span className="gradient-text">with AI</span>
           </h2>
           <p className="section-subtitle max-w-2xl mx-auto" style={{ marginBottom: 0 }}>
-            A repeatable, AI-accelerated workflow that takes an idea from research
-            to a monitored, scaling product — not just code that compiles.
+            Codex and Claude are part of my everyday engineering workflow, from research and architecture
+            to implementation and testing. I also use AI to edit videos and create product content.
           </p>
         </motion.div>
 

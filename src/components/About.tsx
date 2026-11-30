@@ -64,7 +64,7 @@ export default function About() {
             >
               I'm an <span style={{ color: '#a78bfa', fontWeight: 600 }}>AI Product Engineer</span> and{' '}
               <span style={{ color: '#67e8f9', fontWeight: 600 }}>Senior Mobile Architect</span> based in Ahmedabad, India,
-              working remote-first with founders and product teams worldwide. For 5+ years I've turned ideas into
+              able to work from anywhere and collaborate with founders and product teams worldwide. For 5+ years I've turned ideas into
               high-performance, cross-platform mobile products — 19+ shipped to the App Store and Google Play.
             </motion.p>
 
@@ -91,8 +91,9 @@ export default function About() {
               style={{ color: '#94a3b8' }}
             >
               I build with an <span style={{ color: '#f59e0b', fontWeight: 600 }}>AI-first workflow</span> —
-              Claude, GitHub Copilot, and custom AI tooling wired into the pipeline — to ship faster, catch bugs
-              earlier, and deliver smarter, more scalable products. I don't sell code; I help companies build products.
+              Codex, Claude, and GitHub Copilot support my day-to-day implementation, debugging, refactoring,
+              and code review. I also use AI for video editing and creative content, bringing the same
+              hands-on approach to both product engineering and visual storytelling.
             </motion.p>
 
             {/* Info cards grid */}
